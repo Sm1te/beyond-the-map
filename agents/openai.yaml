@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beyond the Map"
+  short_description: "Turn fuzzy projects into verified outcomes."
+  default_prompt: "Use $beyond-the-map to find the unknowns, preserve my decision ownership, and take this project to a verified outcome."

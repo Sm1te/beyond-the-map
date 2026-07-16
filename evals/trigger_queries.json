@@ -1,0 +1,85 @@
+{
+  "skill_name": "beyond-the-map",
+  "queries": [
+    {
+      "prompt": "Use beyond-the-map to take this rough product idea from unknown discovery through verified delivery and handoff.",
+      "should_trigger": true
+    },
+    {
+      "prompt": "这个项目很复杂，我只知道大概方向。先帮我找出没意识到的问题，再做方案、计划、执行和验收。",
+      "should_trigger": true
+    },
+    {
+      "prompt": "We are replacing our billing architecture across three services. I need an end-to-end process with decision ownership, migration evidence, rollback, and a durable handoff.",
+      "should_trigger": true
+    },
+    {
+      "prompt": "使用 beyond-the-map 的深度模式推进这个跨团队迁移，重要决策都由我确认。",
+      "should_trigger": true
+    },
+    {
+      "prompt": "I have project-notes from a previous session. Resume the accepted plan, verify it still matches reality, execute in batches, and prove every acceptance criterion.",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Help me turn this unstructured context dump into a project map, compare real alternatives, make the consequential decisions, and carry the chosen approach through validation.",
+      "should_trigger": true
+    },
+    {
+      "prompt": "这个产品方向涉及用户权限、数据迁移和多个利益相关方。我需要一套从盲点发现到复盘的完整推进流程。",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Take this research prototype to a production-ready, evidence-backed outcome without taking over the decisions I should own.",
+      "should_trigger": true
+    },
+    {
+      "prompt": "Run a full project lifecycle: discover unknowns, prototype uncertain parts, grill the architecture choices, plan, build, verify, document, and quiz me.",
+      "should_trigger": true
+    },
+    {
+      "prompt": "我们要把一个模糊的治理方案落成可上线的系统，过程中需要持续记录未知项、决策、偏差、验收证据和回滚准备。",
+      "should_trigger": true
+    },
+    {
+      "prompt": "基于现成架构草案 grill me，一次只问一个高影响决策。",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Brainstorm three different onboarding flows and show me cheap prototypes. Do not plan or implement.",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Research the latest Agent Skills specification and give me a cited summary.",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Review this pull request against the spec and our coding standards.",
+      "should_trigger": false
+    },
+    {
+      "prompt": "README 里有一个明确的拼写错误，直接修复并确认 diff。",
+      "should_trigger": false
+    },
+    {
+      "prompt": "这个单元测试为什么报错？先诊断根因，不要改代码。",
+      "should_trigger": false
+    },
+    {
+      "prompt": "把这份已经确认的 PRD 拆成可以独立领取的 issues。",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Known unknowns 和 unknown unknowns 分别是什么意思？",
+      "should_trigger": false
+    },
+    {
+      "prompt": "给我十个周末活动点子，预算 500 元以内。",
+      "should_trigger": false
+    },
+    {
+      "prompt": "Summarize the article I pasted and preserve its main argument.",
+      "should_trigger": false
+    }
+  ]
+}

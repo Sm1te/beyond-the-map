@@ -2,6 +2,10 @@
 
 **找出未知，保留判断，用证据完成项目。**
 
+[![CI](https://github.com/Sm1te/beyond-the-map/actions/workflows/ci.yml/badge.svg)](https://github.com/Sm1te/beyond-the-map/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Sm1te/beyond-the-map)](https://github.com/Sm1te/beyond-the-map/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Beyond the Map 是一套面向复杂项目的 Agent Skill。它帮助用户和 Agent 从模糊想法出发，依次完成未知项发现、方案探索、关键决策、计划、执行、验证、交接和复盘，同时把真正重要的判断权留给用户。
 
 [English](README.md)
@@ -29,18 +33,13 @@ Beyond the Map 会在整个项目过程中持续维护这段差距：
 
 ## 快速安装
 
-在本地仓库目录使用兼容 Agent Skills 的安装器：
+使用开放的 Agent Skills CLI 全局安装：
 
 ```bash
-npx skills add . --skill beyond-the-map
+npx skills add Sm1te/beyond-the-map -g
 ```
 
-手动安装到用户级目录：
-
-```bash
-mkdir -p ~/.agents/skills
-cp -R . ~/.agents/skills/beyond-the-map
-```
+去掉 `-g` 时只安装到当前项目。安装器会自动识别 Codex、Claude Code 等兼容宿主。
 
 然后显式调用：
 
@@ -48,7 +47,9 @@ cp -R . ~/.agents/skills/beyond-the-map
 使用 beyond-the-map。我有一个还比较模糊的项目想法，先帮我找出未知项，不要开始实现。
 ```
 
-仓库发布后，也可以通过 GitHub URL 直接执行 `npx skills add`。
+## 适用场景
+
+适合跨多个阶段、包含关键决策，或存在较多未知项的项目。事实查询、单一阶段任务、简单修改，以及验收标准已经清楚的小范围修复，应直接使用更聚焦的 Skill。
 
 ## 两类运行模式
 
@@ -101,15 +102,17 @@ Beyond the Map 遵循标准 `SKILL.md` 目录结构，面向 Codex、Claude Code
 
 Skill 不包含遥测、托管服务或运行时网络依赖。
 
-## 从 Project Pilot 迁移
-
-Beyond the Map 保留 Project Pilot 原有的 `project-notes/` 文件名和稳定 ID，现有项目记录可以直接继续使用。日常变化只有调用名从 `project-pilot` 改为 `beyond-the-map`。
-
 ## 校验
 
 ```bash
 python3 scripts/validate_package.py
 python3 scripts/test_init_project_notes.py
+```
+
+测试本地仓库能否被安装器识别：
+
+```bash
+npx skills add . --list
 ```
 
 `evals/trigger_queries.json` 检查触发边界，`evals/evals.json` 检查查清问题、方案、计划、执行、验证、安全、语言和简单任务克制。

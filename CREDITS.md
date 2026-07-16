@@ -1,6 +1,6 @@
 # Origins and influences
 
-Beyond the Map is an independent integration created by Robin. It combines public ideas and open-source workflows into one end-to-end project method. It is not affiliated with or endorsed by Anthropic, Thariq Shihipar, Matt Pocock, Jesse Vincent, or their projects.
+Beyond the Map is an independent integration created and maintained by [Robin Li (@Sm1te)](https://github.com/Sm1te). It combines public ideas and open-source workflows into one end-to-end project method. It is not affiliated with or endorsed by Anthropic, Thariq Shihipar, Matt Pocock, Jesse Vincent, or their projects.
 
 ## Conceptual origin
 

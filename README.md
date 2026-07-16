@@ -2,6 +2,10 @@
 
 **Find the unknowns. Keep the judgment. Prove the outcome.**
 
+[![CI](https://github.com/Sm1te/beyond-the-map/actions/workflows/ci.yml/badge.svg)](https://github.com/Sm1te/beyond-the-map/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/Sm1te/beyond-the-map)](https://github.com/Sm1te/beyond-the-map/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Beyond the Map is an end-to-end Agent Skill for consequential projects. It helps a human and an agent move from fuzzy intent through unknown discovery, design, decisions, planning, execution, verification, handoff, and retrospective—without handing the user's judgment to the agent.
 
 [简体中文](README.zh-CN.md)
@@ -29,18 +33,13 @@ DISCOVER → DESIGN → PLAN → EXECUTE → VERIFY → PRESENT → INTERNALIZE 
 
 ## Quick start
 
-Install from a local clone with any Agent Skills-compatible installer:
+Install globally with the open Agent Skills CLI:
 
 ```bash
-npx skills add . --skill beyond-the-map
+npx skills add Sm1te/beyond-the-map -g
 ```
 
-Manual user-level installation:
-
-```bash
-mkdir -p ~/.agents/skills
-cp -R . ~/.agents/skills/beyond-the-map
-```
+Omit `-g` to install it only for the current project. The installer detects supported agents such as Codex and Claude Code.
 
 Then invoke it explicitly:
 
@@ -48,7 +47,9 @@ Then invoke it explicitly:
 Use beyond-the-map. I have a rough project idea. Start by finding the unknowns and stop before implementation.
 ```
 
-After the repository is published, users can also install directly from its GitHub URL with `npx skills add`.
+## When to use it
+
+Use Beyond the Map when a project spans several phases, carries consequential decisions, or has enough uncertainty that a plausible plan could still be wrong. Use a narrower skill for factual questions, one isolated phase, simple edits, or bounded fixes with clear acceptance criteria.
 
 ## Choose the operating mode
 
@@ -103,15 +104,17 @@ Beyond the Map follows the standard `SKILL.md` package layout and is designed fo
 
 The skill has no telemetry, hosted service, or runtime network dependency.
 
-## Migration from Project Pilot
-
-Beyond the Map preserves the existing `project-notes/` filenames and stable IDs used by Project Pilot. Existing projects can be resumed without rewriting their artifacts. Only the invocation name changes from `project-pilot` to `beyond-the-map`.
-
 ## Evaluation and development
 
 ```bash
 python3 scripts/validate_package.py
 python3 scripts/test_init_project_notes.py
+```
+
+To test a local checkout with the installer:
+
+```bash
+npx skills add . --list
 ```
 
 `evals/trigger_queries.json` covers invocation boundaries. `evals/evals.json` covers behavior across discovery, design, planning, execution, verification, safety, language, and simple-task restraint.
